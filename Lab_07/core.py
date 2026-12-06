@@ -1,5 +1,3 @@
-"""Functional pipelines and ranking operations for online course records."""
-
 from __future__ import annotations
 
 from collections.abc import Callable, Iterable, Sequence

@@ -1,4 +1,3 @@
-"""Course data and deterministic ranking for laboratory work 7."""
 
 from __future__ import annotations
 

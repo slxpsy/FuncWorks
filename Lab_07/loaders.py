@@ -1,4 +1,3 @@
-"""Polymorphic JSON, CSV, path, stream, and collection course loaders."""
 
 from __future__ import annotations
 

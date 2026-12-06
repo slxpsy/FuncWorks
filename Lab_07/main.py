@@ -1,4 +1,3 @@
-"""Demonstrate the course-ranking pipeline for variant 12."""
 
 from __future__ import annotations
 
